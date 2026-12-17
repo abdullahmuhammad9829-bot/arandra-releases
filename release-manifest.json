@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-17 11:26:06",
+  "products": {
+    "examon": {
+      "name": "ExamON CBT Android",
+      "web": {
+        "version": "2.0.291",
+        "requires_sql": false,
+        "sql_version": "",
+        "changelog": "Rilis resmi ExamON CBT Android v2.0.266 dengan dukungan QR pairing sekolah dan halaman unduh siswa Arandra Store.",
+        "update_portal_url": "https://arandra-store.pages.dev/portal?mode=update&product=examon-cloud"
+      },
+      "apk": {
+        "version": "2.0.266",
+        "version_code": 368,
+        "min_version_code": 360,
+        "download_url": "https://github.com/abdullahmuhammad9829-bot/arandra-releases/releases/download/examon-apk-v2.0.266/ExamON-v2.0.266.apk",
+        "file_name": "ExamON-v2.0.266-STABLE.apk",
+        "size_bytes": 18298900,
+        "sha256": "9be0e377dd6de2ece9a48e9884c859392b0c52d1ebc3874d542fca8fdf7b5620",
+        "changelog": "Rilis resmi ExamON CBT Android v2.0.266 dengan dukungan QR pairing sekolah dan halaman unduh siswa Arandra Store.",
+        "published_at": "2026-12-17 11:26:06"
+      }
+    }
+  }
+}
